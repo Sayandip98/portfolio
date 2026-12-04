@@ -2,7 +2,7 @@
   min-height: 100vh;
   position: relative;
   overflow-x: hidden;
-  background-color: var(--bg-main, #08090D);
+  background-color: var(--bg-main, #0B0D12);
 }
 
 #main-content {

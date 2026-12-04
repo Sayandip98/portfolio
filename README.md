@@ -1,16 +1,83 @@
-# React + Vite
+# Sayandip Kundu — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal full-stack developer portfolio built with React and Vite, structured around modular feature sections, reusable UI primitives, and separated static data.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19** (`react`, `react-dom`)
+- **Vite 8** (`vite`, `@vitejs/plugin-react`)
+- **Framer Motion** (`framer-motion`)
+- **Lucide React** (`lucide-react`)
+- **Oxlint** (`oxlint`)
+- **CSS3** (custom properties, CSS Grid, Flexbox, responsive media queries)
 
-## React Compiler
+## Local Setup & Commands
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the Oxlint configuration
+- Node.js (v18+ recommended) and npm
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Installation
+
+```bash
+git clone https://github.com/Sayandip98/portfolio.git
+cd portfolio
+npm install
+```
+
+### Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local Vite development server with HMR |
+| `npm run build` | Build the production bundle into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run `oxlint` across the codebase |
+
+## Project Structure
+
+```text
+portfolio/
+├── public/
+│   ├── favicon.png
+│   ├── profile.jpg
+│   └── Sayandip_Kundu_Resume.pdf
+├── src/
+│   ├── components/
+│   │   ├── common/          # Shared UI helpers (BrandBadge, SectionHeader, ScrollProgress, ScrollToTop, SocialIcons)
+│   │   └── layout/          # Structural layout components (Navbar, MobileDrawer, Footer)
+│   ├── constants/           # App-wide configuration (resume path, FormSubmit endpoint, section IDs)
+│   ├── data/                # Static portfolio content (about, education, projects, skills, socialLinks)
+│   ├── hooks/               # Reusable React hooks (useActiveSection, useEscapeKey)
+│   ├── pages/               # Page composition (HomePage)
+│   ├── sections/            # Feature-based portfolio sections and section subcomponents
+│   │   ├── About/
+│   │   ├── Contact/
+│   │   ├── Education/
+│   │   ├── Hero/
+│   │   ├── Projects/
+│   │   └── Skills/
+│   ├── styles/              # Design tokens, base styles, reduced-motion rules, and responsive overrides
+│   ├── utils/               # Helper functions (clipboard, smooth scroll, form validation)
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── .gitignore
+├── .oxlintrc.json
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
+```
+
+## Key Folders
+
+- **`src/components/common/`**: Reusable cross-section components (`SectionHeader`, `BrandBadge`, `ScrollProgress`, `ScrollToTop`, `SocialIcons`).
+- **`src/components/layout/`**: Persistent page shell (`Navbar`, `MobileDrawer`, `Footer`) and their stylesheets.
+- **`src/sections/`**: Self-contained section folders (`Hero`, `About`, `Skills`, `Projects`, `Education`, `Contact`), each grouping its subcomponents and styles.
+- **`src/data/`**: All static portfolio content separated from presentation JSX.
+- **`src/hooks/` & `src/utils/`**: Custom React hooks (`useActiveSection`, `useEscapeKey`) and pure utility functions (`clipboard`, `scroll`, `validation`).
+- **`src/constants/`**: Shared constants (`RESUME_URL`, `FORMSUBMIT_ENDPOINT`, `SECTION_IDS`).
+- **`src/styles/`**: CSS custom properties (`variables.css`), global reset/utilities (`global.css`), reduced-motion rules (`animations.css`), and breakpoint adjustments (`responsive.css`).

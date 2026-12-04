@@ -1,0 +1,11 @@
+.logo-accent {
+  color: var(--accent-cyan);
+}
+
+.logo-mid {
+  color: var(--text-primary);
+}
+
+.logo-white {
+  color: var(--text-primary);
+}

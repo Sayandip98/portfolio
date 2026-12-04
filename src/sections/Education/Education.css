@@ -1,0 +1,292 @@
+.journey-section {
+  position: relative;
+}
+
+/* Filter Bar */
+.journey-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.25rem;
+  padding: 0.3rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  width: fit-content;
+}
+
+.journey-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid transparent;
+}
+
+.journey-filter-btn:hover {
+  color: var(--text-primary);
+}
+
+.journey-filter-btn.active {
+  color: var(--accent-cyan);
+  background: var(--accent-cyan-soft);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+/* Single Timeline Container */
+.single-timeline-container {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  padding-left: 10px;
+}
+
+/* Clean Vertical Spine */
+.timeline-spine {
+  position: absolute;
+  top: 15px;
+  bottom: 25px;
+  left: 20px;
+  width: 2px;
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.45) 0%, rgba(129, 140, 248, 0.3) 70%, rgba(255, 255, 255, 0.05) 100%);
+  z-index: 1;
+}
+
+/* Timeline Stream */
+.single-timeline-stream {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+}
+
+.single-timeline-entry {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Static Clean Node on the Line */
+.timeline-node-anchor {
+  position: absolute;
+  left: 11px;
+  top: 26px;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transform: translateX(-50%);
+}
+
+.node-pulse-halo {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+
+.node-pulse-halo.cyan {
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+}
+
+.node-pulse-halo.violet {
+  background: rgba(129, 140, 248, 0.14);
+  border: 1px solid rgba(129, 140, 248, 0.45);
+}
+
+.node-inner-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+.node-inner-dot.cyan {
+  background: var(--accent-cyan);
+}
+
+.node-inner-dot.violet {
+  background: var(--accent-violet);
+}
+
+/* Timeline Card on the Right */
+.timeline-entry-card {
+  margin-left: 42px;
+  width: calc(100% - 42px);
+  padding: 1.65rem 2rem;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--transition-normal),
+              background-color var(--transition-normal),
+              box-shadow var(--transition-normal);
+}
+
+.timeline-entry-card:hover {
+  border-color: var(--border-accent);
+  background: var(--bg-card-hover);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Header & Meta */
+.entry-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.entry-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.entry-period-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.entry-type-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-sm);
+}
+
+.entry-type-badge.badge-cyan {
+  color: var(--accent-cyan);
+  background: var(--accent-cyan-soft);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+}
+
+.entry-type-badge.badge-violet {
+  color: #C7D2FE;
+  background: var(--accent-violet-soft);
+  border: 1px solid rgba(129, 140, 248, 0.25);
+}
+
+.entry-status-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+/* Titles */
+.entry-title {
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+
+.entry-institution {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--accent-cyan);
+  margin-bottom: 0.65rem;
+  display: inline-block;
+}
+
+.entry-desc {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+/* Highlights */
+.entry-highlights-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.15rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.entry-highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.highlight-icon-cyan {
+  color: var(--accent-cyan);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Tags */
+.entry-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+.entry-tag-pill {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  padding: 0.2rem 0.6rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .single-timeline-container {
+    padding-left: 0;
+  }
+
+  .timeline-spine {
+    left: 11px;
+  }
+
+  .timeline-node-anchor {
+    left: 2px;
+  }
+
+  .timeline-entry-card {
+    margin-left: 28px;
+    width: calc(100% - 28px);
+    padding: 1.35rem;
+  }
+}

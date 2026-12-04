@@ -2,9 +2,9 @@
 
 @media (max-width: 1024px) {
   :root {
-    --header-height: 70px;
-    --space-4xl: 5.5rem;
-    --space-3xl: 4rem;
+    --header-height: 68px;
+    --space-4xl: 4rem;
+    --space-3xl: 2.5rem;
   }
 
   .container {
@@ -15,49 +15,52 @@
 @media (max-width: 768px) {
   :root {
     --header-height: 64px;
-    --space-4xl: 4rem;
-    --space-3xl: 3rem;
-    --space-2xl: 2rem;
+    --space-4xl: 3.25rem;
+    --space-3xl: 2.25rem;
+    --space-2xl: 1.75rem;
   }
 
   .section-title {
-    font-size: 2rem;
+    font-size: 1.7rem;
   }
 
   .section-description {
-    font-size: 1rem;
-  }
-
-  .mouse-glow-follower {
-    display: none; /* Disable pointer-follower on touch screens for performance */
+    font-size: 0.96rem;
   }
 
   .btn {
-    padding: 0.7rem 1.3rem;
+    padding: 0.65rem 1.2rem;
     font-size: 0.9rem;
+  }
+
+  .floating-scroll-top-btn {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 38px;
+    height: 38px;
   }
 }
 
 @media (max-width: 480px) {
   :root {
     --container-padding: 1rem;
-    --space-4xl: 3.5rem;
-    --space-3xl: 2.5rem;
+    --space-4xl: 2.75rem;
+    --space-3xl: 1.75rem;
   }
 
   .section-title {
-    font-size: 1.75rem;
+    font-size: 1.55rem;
   }
 
   .section-tag {
-    font-size: 0.75rem;
-    padding: 0.3rem 0.7rem;
+    font-size: 0.74rem;
+    padding: 0.25rem 0.65rem;
   }
 }
 
 @media (max-width: 375px) {
   .section-title {
-    font-size: 1.6rem;
+    font-size: 1.45rem;
   }
 
   .btn {
