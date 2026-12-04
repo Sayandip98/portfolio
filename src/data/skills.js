@@ -41,13 +41,13 @@ export const skillDomainGroups = [
     theme: "cyan",
     iconName: "Radio"
   },
-  {
-    id: "ai-ml",
-    title: "AI & Machine Learning",
-    subtitle: "LLM Systems, Retrieval & Language",
-    theme: "violet",
-    iconName: "Brain"
-  },
+  // {
+  //   id: "ai-ml",
+  //   title: "AI & Machine Learning",
+  //   subtitle: "LLM Systems, Retrieval & Language",
+  //   theme: "violet",
+  //   iconName: "Brain"
+  // },
   {
     id: "tools",
     title: "Developer Tools",
@@ -130,13 +130,13 @@ export const skillsData = [
     tag: "Styling",
     iconName: "Palette"
   },
-  {
-    name: "Redux Toolkit",
-    category: "frontend",
-    focus: "Centralized State, Slices, Async Thunks, RTK Query",
-    tag: "State",
-    iconName: "Boxes"
-  },
+  // {
+  //   name: "Redux Toolkit",
+  //   category: "frontend",
+  //   focus: "Centralized State, Slices, Async Thunks, RTK Query",
+  //   tag: "State",
+  //   iconName: "Boxes"
+  // },
   {
     name: "Tailwind CSS",
     category: "frontend",
@@ -210,41 +210,41 @@ export const skillsData = [
   },
 
   // AI & Machine Learning
-  {
-    name: "Generative AI",
-    category: "ai-ml",
-    focus: "Content Synthesis, Multimodal Workflows, API Integration",
-    tag: "AI Systems",
-    iconName: "Sparkles"
-  },
-  {
-    name: "LLMs",
-    category: "ai-ml",
-    focus: "Large Language Model Integration, Context Management, Inference",
-    tag: "Models",
-    iconName: "Bot"
-  },
-  {
-    name: "RAG",
-    category: "ai-ml",
-    focus: "Vector Retrieval, Grounded Generation, Document Chunking",
-    tag: "Retrieval",
-    iconName: "Layers"
-  },
-  {
-    name: "NLP",
-    category: "ai-ml",
-    focus: "Text Processing, Semantic Understanding, Tokenization",
-    tag: "Language AI",
-    iconName: "Brain"
-  },
-  {
-    name: "Prompt Engineering",
-    category: "ai-ml",
-    focus: "Structured Prompts, Few-Shot Design, Output Reliability",
-    tag: "Optimization",
-    iconName: "Zap"
-  },
+  // {
+  //   name: "Generative AI",
+  //   category: "ai-ml",
+  //   focus: "Content Synthesis, Multimodal Workflows, API Integration",
+  //   tag: "AI Systems",
+  //   iconName: "Sparkles"
+  // },
+  // {
+  //   name: "LLMs",
+  //   category: "ai-ml",
+  //   focus: "Large Language Model Integration, Context Management, Inference",
+  //   tag: "Models",
+  //   iconName: "Bot"
+  // },
+  // {
+  //   name: "RAG",
+  //   category: "ai-ml",
+  //   focus: "Vector Retrieval, Grounded Generation, Document Chunking",
+  //   tag: "Retrieval",
+  //   iconName: "Layers"
+  // },
+  // {
+  //   name: "NLP",
+  //   category: "ai-ml",
+  //   focus: "Text Processing, Semantic Understanding, Tokenization",
+  //   tag: "Language AI",
+  //   iconName: "Brain"
+  // },
+  // {
+  //   name: "Prompt Engineering",
+  //   category: "ai-ml",
+  //   focus: "Structured Prompts, Few-Shot Design, Output Reliability",
+  //   tag: "Optimization",
+  //   iconName: "Zap"
+  // },
 
   // Developer Tools
   {

@@ -58,6 +58,6 @@ export const journeyItems = [
       "Strong analytical problem-solving foundation in Advanced Mathematics and Physics.",
       "Early programming fundamentals and procedural code structure."
     ],
-    tags: ["Mathematics", "Physics", "Computer Science"]
+    tags: ["Mathematics", "Physics", "Computer Science", "Chemistry"]
   }
 ];
